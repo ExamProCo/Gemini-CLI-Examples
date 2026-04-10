@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>2048 Clone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="title-container">
+                <h1 class="title">2048</h1>
+                <div class="scores-container">
+                    <div class="score-container">
+                        <div class="score-label">SCORE</div>
+                        <div id="score" class="score-value">0</div>
+                    </div>
+                    <div class="best-container">
+                        <div class="score-label">BEST</div>
+                        <div id="best-score" class="score-value">0</div>
+                    </div>
+                </div>
+            </div>
+            <div class="game-intro">
+                <p class="game-explanation">Join the numbers and get to the <strong>2048 tile!</strong></p>
+                <button id="restart-button" class="restart-button">New Game</button>
+            </div>
+        </header>
+
+        <div class="game-container">
+            <div id="game-message" class="game-message">
+                <p></p>
+                <div class="lower">
+                    <button id="keep-playing-button" class="keep-playing-button">Keep going</button>
+                    <button id="retry-button" class="retry-button">Try again</button>
+                </div>
+            </div>
+
+            <div class="grid-container">
+                <!-- 4x4 background grid -->
+                <div class="grid-row">
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                </div>
+                <div class="grid-row">
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                </div>
+                <div class="grid-row">
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                </div>
+                <div class="grid-row">
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                </div>
+            </div>
+
+            <div id="tile-container" class="tile-container"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
