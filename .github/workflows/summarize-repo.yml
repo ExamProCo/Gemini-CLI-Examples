@@ -1,0 +1,19 @@
+name: Summarize Repository
+
+on:
+  workflow_dispatch:
+
+jobs:
+  summarize:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run Gemini CLI
+        uses: google-github-actions/run-gemini-cli@v0
+        with:
+          api-key: ${{ secrets.GEMINI_API_KEY }}
+          command: gemini "Summarize this repository in a few paragraphs, focusing on its main purpose and structure."
