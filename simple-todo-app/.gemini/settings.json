@@ -1,5 +1,14 @@
 {
+  "general": {
+    "vimMode": true
+  },
   "context": {
     "fileName": ["CLAUDE.md"]
+  },
+  "output": {
+    "format": "json"
+  },
+  "model": {
+    "name": "gemini-3-flash-preview"
   }
 }
