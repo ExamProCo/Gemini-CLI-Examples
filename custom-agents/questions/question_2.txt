@@ -1,0 +1,9 @@
+**Question 2:** きのう、デパートへ 【行】きました。
+A) き
+B) い
+C) し
+D) た
+
+**Answer Key:**
+**Correct Answer: B**
+Explanation: The kanji 「行」 (go) in its verb form 「行きます」 is read as 「い」(i) + 「きます」(kimasu). Therefore, 「い」 is the correct reading. Option A (き) corresponds to 「来」 (to come). Option C (し) corresponds to 「死」 or 「仕」, and D (た) is not a common N5 reading here.
