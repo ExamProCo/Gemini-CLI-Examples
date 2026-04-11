@@ -15,5 +15,5 @@ jobs:
       - name: Run Gemini CLI
         uses: google-github-actions/run-gemini-cli@v0
         with:
-          api-key: ${{ secrets.GEMINI_API_KEY }}
-          command: gemini "Summarize this repository in a few paragraphs, focusing on its main purpose and structure."
+          gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
+          prompt: gemini "Summarize this repository in a few paragraphs, focusing on its main purpose and structure."
